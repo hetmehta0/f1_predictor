@@ -2,6 +2,13 @@
 
 Predict the top ten **after qualifying**, compare learned models with qualifying order, and evaluate races chronologically. Python 3.12 and `uv` manage the environment. Default seasons are the current season plus the previous four (2022–2026 in 2026).
 
+**At a glance**
+
+- Predicts F1 finishing order after qualifying and scores it race by race, training only on earlier races.
+- Compares a random forest and a pairwise ranker against plain qualifying order. On the 2026 holdout (16 races) the learned models did not reliably beat qualifying order, and the README says so. Full numbers are in [VALIDATION.md](VALIDATION.md).
+- Documents the leakage and labelling bugs found in the first version and how they were fixed.
+- Continued in [race-control](https://github.com/hetmehta0/race-control), which adds a strategy simulator, race replay and probabilistic forecasts.
+
 ## Install and run
 
 Install [uv](https://docs.astral.sh/uv/getting-started/installation/) if needed (`brew install uv` on macOS), then:
